@@ -1,5 +1,4 @@
 # AgriShrink
-
 A web application for agricultural procurement and batch tracking. Built to log supplier deliveries, monitor transit times, and calculate weight loss (shrinkage) between farm collection and mill arrival.
 
 ### What's Inside
