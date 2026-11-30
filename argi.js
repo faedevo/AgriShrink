@@ -47,6 +47,8 @@ if (searchInput) {
     searchInput.addEventListener('input', agriSearch);
 }
 
+
+
 const grossTonnage = document.getElementById('total-tonnage');
 const averageShrinkageRate = document.getElementById('average-shrinkage');
 const totalFinancialLoss = document.getElementById('total-financial-loss');
